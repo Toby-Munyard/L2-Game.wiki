@@ -9,3 +9,5 @@ There is no way to win other than getting a higher score than you had before.
 You catch a bomb or miss to many fruit.
 **Controls**
 Left and right arrow keys will move the player left and right.
+**Difficulty**
+The game will have 3 difficulties, easy, medium and hard. The harder the difficulty the more bombs will fall and the game will move faster.
