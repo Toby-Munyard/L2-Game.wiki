@@ -1,4 +1,4 @@
-Welcome to the L2-Game wiki!
+Welcome to the L2-Game wiki! <br>
 **Movement** <br>
 movement will be simple left and right with the player at the bottom of the screen <br>
 **Gave overview** <br>
