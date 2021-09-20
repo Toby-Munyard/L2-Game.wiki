@@ -29,10 +29,10 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `background.src = 'images/Background.jpg';`
 `gameEnd.src = 'images/gameEnd.jpg';`
 <br>
-**Movement Variables**
+**Movement Variables** <br>
 `var leftKeyPressed = false;`
 `var rightKeyPressed = false;`
 <br>
-**Movement Constants**
+**Movement Constants** <br>
 `const LEFT_KEY = 37;`
 `const RIGHT_KEY = 39;`
