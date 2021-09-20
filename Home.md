@@ -11,3 +11,18 @@ You catch a bomb or miss too many fruit. <br>
 Left and right arrow keys will move the player left and right. <br>
 **Difficulty** <br>
 The game will have 3 difficulties, easy, medium and hard. The harder the difficulty the more bombs will fall and the game will move faster.
+**Variables** <br>
+`var pXpos`
+`var pYpos`
+`const PSIZE`
+`var pXspeed`
+`var pYspeed`
+`var sans = new Image();`
+`sans.src = 'images/sans.png'`
+
+`var backgroundheight`
+`var backgroundwidth`
+`var background = new Image();`
+`var gameEnd = new Image();`
+`background.src = 'images/Background.jpg';`
+`gameEnd.src = 'images/gameEnd.jpg';`
