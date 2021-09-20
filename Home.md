@@ -37,20 +37,12 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `const LEFT_KEY = 37;`
 `const RIGHT_KEY = 39;`
 
-**Describe 2 relevant implications**
-<br>
-Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. 
-<br>
-Aesthetics = ensuring that the program has an attractive art style that is easy on the eyes and will not bore the user.  
-<br>
-**Explaining 2 relevant implications**
-<br>
-Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.    
-<br>
-Aesthetics = This is so all users can have a more enjoyable experience when using my game.
-<br>
-**Addressing 2 relevant implications**
-<br>
-Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested every stage of the game to ensure all bugs were fixed by the time the game was completed. 
-<br>
+**Describe 2 relevant implications**<br>
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. <br>
+Aesthetics = ensuring that the program has an attractive art style that is easy on the eyes and will not bore the user.  <br>
+**Explaining 2 relevant implications**<br>
+Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.    <br>
+Aesthetics = This is so all users can have a more enjoyable experience when using my game.<br>
+**Addressing 2 relevant implications**<br>
+Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested every stage of the game to ensure all bugs were fixed by the time the game was completed. <br>
 Aesthetics = The style of sprites stick out against the background while maintaining the same sort of art style (pixelated). This is to make the objective obvious and help the player to complete their goal.
