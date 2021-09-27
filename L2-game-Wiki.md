@@ -36,7 +36,8 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 **Movement Constants** <br>
 `const LEFT_KEY = 37;`
 `const RIGHT_KEY = 39;`
-
+<br>
+**Key Parts of Code Broken Down**<br>
 **Describe 2 relevant implications**<br>
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. <br>
 Aesthetics = ensuring that the program has an attractive art style that is easy on the eyes and will not bore the user.  <br>
