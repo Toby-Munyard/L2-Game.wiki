@@ -18,8 +18,8 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `const PSIZE`
 `var pXspeed`
 `var pYspeed`
-`var sans = new Image();`
-`sans.src = 'images/sans.png'`
+`var basket = new Image();`
+`basket.src = 'images/basket.png'`
 <br>
 **Background Variables** <br>
 `var backgroundheight`
