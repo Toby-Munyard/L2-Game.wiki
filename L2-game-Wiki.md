@@ -4,7 +4,7 @@ movement will be simple left and right with the player at the bottom of the scre
 **Gave overview** <br>
 Fruit will fall from the top of the screen for the player to catch, the player can move left and right. The player will try to catch as much fruit as possible to get a higher score. If the player misses too many fruit or catches one of the bombs falling down the game will end and will give the player their score. <br>
 **How do you win?** <br>
-There is no way to win other than getting a higher score than you had before. <br>
+There is no way to win but get a higher score than you had before. <br>
 **How do you lose** <br>
 You catch a bomb or miss too many fruit. <br>
 **Controls** <br>
