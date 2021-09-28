@@ -37,9 +37,19 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `const LEFT_KEY = 37;`
 `const RIGHT_KEY = 39;`
 <br>
-**Key Parts of Code Broken Down**<br>
-function enemyMove(){} and function fruitMove(){}<br>
-enemyMove and fruitMove are the functions used for collision between the player and other objects, enemies and fruit. When the player and an enemy overlap the player's health decreases by one, without this the game would not be able to end and function as it does now. When the player and a piece of fruit overlap the player's score increase by one, without this scoring would not be possible, an essential part of the game. <br>
+**Functions**
+mainloop<br>
+enemyMove<br>
+makeEnemy<br>
+drawEnemy<br>
+fruitMove<br>
+makeFruit<br>
+drawFruit<br>
+keyPressed<br>
+PlayerMove<br>
+colorRect<br>
+colorText<br>
+
 **Describe 2 relevant implications**<br>
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. <br>
 Aesthetics = ensuring that the program has an attractive art style that is easy on the eyes and will not bore the user.  <br>
