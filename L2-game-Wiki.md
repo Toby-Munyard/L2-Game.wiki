@@ -37,18 +37,18 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `const LEFT_KEY = 37;`
 `const RIGHT_KEY = 39;`
 <br>
-**Functions**
-mainloop<br>
-enemyMove<br>
-makeEnemy<br>
-drawEnemy<br>
-fruitMove<br>
-makeFruit<br>
-drawFruit<br>
-keyPressed<br>
-PlayerMove<br>
-colorRect<br>
-colorText<br>
+**Functions**<br>
+mainloop<br> Runs 60 times per second, runs other game functions if gameRun = true<br>
+enemyMove<br><br>
+makeEnemy<br><br>
+drawEnemy<br><br>
+fruitMove<br><br>
+makeFruit<br><br>
+drawFruit<br><br>
+keyPressed<br><br>
+PlayerMove<br><br>
+colorRect<br><br>
+colorText<br><br>
 
 **Describe 2 relevant implications**<br>
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. <br>
