@@ -42,13 +42,14 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 enemyMove<br>Controls how fast enemies move, when an enemy leaves the bottom of the canvas it resets them to the top and controls collision between the player and the enemies. When an enemy hits a player the health variable decreases by one.<br>
 **makeEnemy**<br>Controls the spawning of enemies, where they spawn as well as the speed and private enemy variables.<br>
 **drawEnemy**<br>Puts the sprite on the enemies and draws their size.<br>
-**fruitMove**<br><br>
-**makeFruit**<br><br>
-**drawFruit**<br><br>
-**keyPressed**<br><br>
-**PlayerMove**<br><br>
-**colorRect**<br><br>
-**colorText**<br><br>
+**fruitMove**<br>Controls the movement of the fruit pickups that the player picks up to increase their score.<br>
+**makeFruit**<br>Controls the spawning of fruit, where they spawn as well as the speed and private fruit variables.<br>
+**drawFruit**<br>Puts the sprite on the fruit and draws their size.<br>
+**keyPressed**<br>Detects when a key is pressed by the player.<br>
+**keyReleased**<br>Detects when a key is released by the player.<br>
+**PlayerMove**<br>Allows the player to move the player sprite around the canvas.<br>
+**colorRect**<br>Fills the canvas the game runs on.<br>
+**colorText**<br>Puts text on the canvas the game runs on.<br>
 
 **Describe 2 relevant implications**<br>
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. <br>
