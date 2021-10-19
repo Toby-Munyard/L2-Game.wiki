@@ -62,5 +62,8 @@ Aesthetics = This is so all users can have a more enjoyable experience when usin
 Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested every stage of the game to ensure all bugs were fixed by the time the game was completed. <br>
 Aesthetics = The style of sprites stick out against the background while maintaining the same sort of art style (pixelated). This is to make the objective obvious and help the player to complete their goal.
 <br>
+
 **How planning and trialing helped my result** <br>
 Without constant planning and work arounds when presented with an error my game would not be where it is now. Several errors changed the way I wrote my code resulting in a more concise and high quality end result. An example of this is removing all the code accepting capitals in my difficulty selection prompt, difficulty = difficulty.toLowerCase(); took the place instead forcing all capital letters to lower case cutting down unnecessary code.
+
+The game had alot of parts to it that I hadn't originally accounted for and it wasn't until I encounter them in the programming project did I slowly learn how big a problem really was. My first approach to solving some of these problems so having the problems broken down into smaller parts and taking the program on in parts helped keep my project process on track and focused. I believed this made me far more productive and solutions focused, without the GitHub platform I would have felt more lost and unsure of what were the next best steps to take in order to keep the project moving. I will use this approach in my projects more often as it does make a difference. 
