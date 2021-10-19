@@ -37,6 +37,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `const LEFT_KEY = 37;`
 `const RIGHT_KEY = 39;`
 <br>
+
 **Functions**<br>
 **mainloop**<br> Runs 60 times per second, runs other game functions if gameRun = true<br>
 enemyMove<br>Controls how fast enemies move, when an enemy leaves the bottom of the canvas it resets them to the top and controls collision between the player and the enemies. When an enemy hits a player the health variable decreases by one.<br>
