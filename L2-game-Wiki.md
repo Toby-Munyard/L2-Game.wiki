@@ -40,7 +40,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 
 **Functions**<br>
 **mainloop**<br> Runs 50 times per second, runs other game functions if gameRun = true<br>
-enemyMove<br>Controls how fast enemies move, when an enemy leaves the bottom of the canvas it resets them to the top and controls collision between the player and the enemies. When an enemy hits a player the health variable decreases by one.<br>
+**enemyMove**<br>Controls how fast enemies move, when an enemy leaves the bottom of the canvas it resets them to the top and controls collision between the player and the enemies. When an enemy hits a player the health variable decreases by one.<br>
 **makeEnemy**<br>Controls the spawning of enemies, where they spawn as well as the speed and private enemy variables.<br>
 **drawEnemy**<br>Puts the sprite on the enemies and draws their size.<br>
 **fruitMove**<br>Controls the movement of the fruit pickups that the player picks up to increase their score.<br>
