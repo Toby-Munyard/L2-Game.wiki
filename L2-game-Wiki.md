@@ -54,7 +54,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 
 **Describe 2 relevant implications**<br>
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. <br>
-Aesthetics = ensuring that the program has an attractive art style that is easy on the eyes and will not bore the user.  <br>
+Aesthetics = ensuring that the program has an attractive art style that is easy on the eyes and will not bore the user. This also allows the enemies and pickups the player is trying to avoid and collect pop out from the background making the game better.  <br>
 **Explaining 2 relevant implications**<br>
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.    <br>
 Aesthetics = This is so all users can have a more enjoyable experience when using my game.<br>
