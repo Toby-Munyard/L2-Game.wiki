@@ -60,7 +60,7 @@ var enemy = {<br>
     eYspeed: eYspeed<br>
 }//enemy private vars<br>
 enemies.push(enemy);<br>
-**Fruit Array**
+**Fruit Array**<br>
 var fruit = {<br>
     fXpos: fXpos,<br>
     fYpos: fYpos,<br>
