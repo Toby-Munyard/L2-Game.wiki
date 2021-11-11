@@ -38,12 +38,12 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `const RIGHT_KEY = 39;`
 <br>
 **Fruit Variables**<br>
-'var fPos'
-            'const FSIZE'
-            'var fXpos'
-            'var fYpos'
-            'var fXspeed'
-            'var fYspeed'
+`var fPos`
+`const FSIZE`
+`var fXpos`
+`var fYpos`
+`var fXspeed`
+`var fYspeed`
 **Enemy Variables**
 **Functions**<br>
 **mainloop**<br> Runs 50 times per second, runs other game functions if gameRun = true<br>
