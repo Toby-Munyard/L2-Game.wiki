@@ -43,7 +43,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `var fXpos`
 `var fYpos`
 `var fXspeed`
-`var fYspeed`
+`var fYspeed` <br>
 **Enemy Variables**
 **Functions**<br>
 **mainloop**<br> Runs 50 times per second, runs other game functions if gameRun = true<br>
