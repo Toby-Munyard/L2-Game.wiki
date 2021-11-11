@@ -51,7 +51,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `var eYpos` 
 `var eXspeed` 
 `var eYspeed` <br>
-**Enemy Array**<br>
+**Enemy Private Vars**<br>
 var enemy = {<br>
     eXpos: eXpos,<br>
     eYpos: eYpos,<br>
@@ -60,7 +60,7 @@ var enemy = {<br>
     eYspeed: eYspeed<br>
 }//enemy private vars<br>
 enemies.push(enemy);<br>
-**Fruit Array**<br>
+**Fruit Private Vars**<br>
 var fruit = {<br>
     fXpos: fXpos,<br>
     fYpos: fYpos,<br>
