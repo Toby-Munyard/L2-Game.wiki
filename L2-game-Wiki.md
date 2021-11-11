@@ -44,7 +44,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `var fYpos`
 `var fXspeed`
 `var fYspeed` <br>
-**Enemy Variables**
+**Enemy Variables**<br>
 `var ePos`
 `const ESIZE`            
 `var eXpos`
