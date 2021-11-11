@@ -51,7 +51,7 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `var eYpos` 
 `var eXspeed` 
 `var eYspeed` <br>
-**Enemy Array**
+**Enemy Array**<br>
 var enemy = {<br>
     eXpos: eXpos,<br>
     eYpos: eYpos,<br>
