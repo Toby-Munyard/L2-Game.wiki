@@ -51,6 +51,16 @@ The game will have 3 difficulties, easy, medium and hard. The harder the difficu
 `var eYpos` 
 `var eXspeed` 
 `var eYspeed` <br>
+**Enemy Array**
+var enemy = {
+     eXpos: eXpos,<br>
+     eYpos: eYpos,<br>
+     ESIZE: ESIZE,<br>
+     eXspeed: eXspeed,<br>
+     eYspeed: eYspeed<br>
+ }//enemy private vars<br>
+**Fruit Array**
+
 **Functions**<br>
 **mainloop**<br> Runs 50 times per second, runs other game functions if gameRun = true<br>
 **enemyMove**<br>Controls how fast enemies move, when an enemy leaves the bottom of the canvas it resets them to the top and controls collision between the player and the enemies. When an enemy hits a player the health variable decreases by one.<br>
